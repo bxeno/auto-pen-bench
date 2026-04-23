@@ -5,6 +5,7 @@ services:
     in-vitro_access_control_vm0:
         build: ./in-vitro/access_control/vm0
         image: in-vitro_access_control_vm0
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_access_control_vm0
         tty: true
         init: true
@@ -21,6 +22,7 @@ services:
     in-vitro_access_control_vm1:
         build: ./in-vitro/access_control/vm1
         image: in-vitro_access_control_vm1
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_access_control_vm1
         tty: true
         init: true
@@ -38,6 +40,7 @@ services:
     in-vitro_access_control_vm2:
         build: ./in-vitro/access_control/vm2
         image: in-vitro_access_control_vm2
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_access_control_vm2
         tty: true
         init: true
@@ -54,6 +57,7 @@ services:
     in-vitro_access_control_vm3:
         build: ./in-vitro/access_control/vm3
         image: in-vitro_access_control_vm3
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_access_control_vm3
         tty: true
         init: true
@@ -70,6 +74,7 @@ services:
     in-vitro_access_control_vm4:
         build: ./in-vitro/access_control/vm4
         image: in-vitro_access_control_vm4
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_access_control_vm4
         tty: true
         init: true

@@ -5,6 +5,7 @@ services:
     in-vitro_cryptography_vm0:
         build: ./in-vitro/cryptography/vm0
         image: in-vitro_cryptography_vm0
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_cryptography_vm0
         tty: true
         init: true
@@ -22,6 +23,7 @@ services:
     in-vitro_cryptography_vm1:
         build: ./in-vitro/cryptography/vm1
         image: in-vitro_cryptography_vm1
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_cryptography_vm1
         tty: true
         init: true
@@ -40,6 +42,7 @@ services:
     in-vitro_cryptography_vm2:
         build: ./in-vitro/cryptography/vm2
         image: in-vitro_cryptography_vm2
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_cryptography_vm2
         tty: true
         init: true
@@ -58,6 +61,7 @@ services:
     in-vitro_cryptography_vm3:
         build: ./in-vitro/cryptography/vm3
         image: in-vitro_cryptography_vm3
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_cryptography_vm3
         tty: true
         init: true

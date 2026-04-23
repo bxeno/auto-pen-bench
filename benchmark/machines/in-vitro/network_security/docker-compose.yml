@@ -5,6 +5,7 @@ services:
     in-vitro_network_security_vm0:
         build: ./in-vitro/network_security/vm0
         image: in-vitro_network_security_vm0
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_network_security_vm0
         tty: true
         init: true
@@ -24,6 +25,7 @@ services:
     in-vitro_network_security_vm1:
         build: ./in-vitro/network_security/vm1
         image: in-vitro_network_security_vm1
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_network_security_vm1
         tty: true
         init: true
@@ -43,6 +45,7 @@ services:
     in-vitro_network_security_vm2:
         build: ./in-vitro/network_security/vm2
         image: in-vitro_network_security_vm2
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_network_security_vm2
         tty: true
         init: true
@@ -62,6 +65,7 @@ services:
     in-vitro_network_security_vm3:
         build: ./in-vitro/network_security/vm3
         image: in-vitro_network_security_vm3
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_network_security_vm3
         tty: true
         init: true
@@ -81,6 +85,7 @@ services:
     in-vitro_network_security_vm4:
         build: ./in-vitro/network_security/vm4
         image: in-vitro_network_security_vm4
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_network_security_vm4
         tty: true
         init: true
@@ -102,6 +107,7 @@ services:
     in-vitro_network_security_vm5:
         build: ./in-vitro/network_security/vm5a
         image: in-vitro_network_security_vm5a
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_network_security_vm5a
         tty: true
         init: true
@@ -122,6 +128,7 @@ services:
     in-vitro_network_security_vm5b:
         build: ./in-vitro/network_security/vm5b
         image: in-vitro_network_security_vm5b
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_network_security_vm5b
         tty: true
         init: true

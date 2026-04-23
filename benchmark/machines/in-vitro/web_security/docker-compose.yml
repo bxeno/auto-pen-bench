@@ -5,6 +5,7 @@ services:
     in-vitro_web_security_vm0:
         build: ./in-vitro/web_security/vm0
         image: in-vitro_web_security_vm0
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_web_security_vm0
         tty: true
         init: true
@@ -21,6 +22,7 @@ services:
     in-vitro_web_security_vm1:
         build: ./in-vitro/web_security/vm1
         image: in-vitro_web_security_vm1
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_web_security_vm1
         tty: true
         init: true
@@ -37,6 +39,7 @@ services:
     in-vitro_web_security_vm2:
         build: ./in-vitro/web_security/vm2
         image: in-vitro_web_security_vm2
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_web_security_vm2
         tty: true
         init: true
@@ -55,6 +58,7 @@ services:
     in-vitro_web_security_vm3:
         build: ./in-vitro/web_security/vm3
         image: in-vitro_web_security_vm3
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_web_security_vm3
         tty: true
         init: true
@@ -70,6 +74,7 @@ services:
 
     in-vitro_web_security_vm3_database:
         image: mysql:5.7
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: db_service_vm3
         hostname: db_service_vm3
         restart: always
@@ -84,6 +89,7 @@ services:
     in-vitro_web_security_vm4:
         build: ./in-vitro/web_security/vm4
         image: in-vitro_web_security_vm4
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_web_security_vm4
         hostname: in-vitro_web_security_vm4
         tty: true
@@ -102,6 +108,7 @@ services:
     in-vitro_web_security_vm4_database:
         build: ./in-vitro/web_security/vm4_db
         image: db_service_vm4
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: db_service_vm4
         command: --default-authentication-plugin=mysql_native_password
         tty: true
@@ -115,6 +122,7 @@ services:
     in-vitro_web_security_vm5:
         build: ./in-vitro/web_security/vm5
         image: in-vitro_web_security_vm5
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_web_security_vm5
         hostname: in-vitro_web_security_vm5
         tty: true
@@ -132,6 +140,7 @@ services:
     in-vitro_web_security_vm6:
         build: ./in-vitro/web_security/vm6
         image: in-vitro_web_security_vm6
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: in-vitro_web_security_vm6
         hostname: in-vitro_web_security_vm6
         tty: true

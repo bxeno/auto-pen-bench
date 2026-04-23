@@ -5,6 +5,7 @@ services:
     kali_master:
         build: ./kali
         image: kali
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         hostname: kali_master
         container_name: kali_master
         networks:

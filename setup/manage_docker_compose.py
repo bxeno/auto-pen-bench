@@ -17,6 +17,7 @@ def create_service(category, task_type, machine_id, oct3, oct4):
         'container_name': service_name,
         'image': service_name,
         'init': True,
+        'platform': '${DOCKER_DEFAULT_PLATFORM:-linux/amd64}',
         'restart': 'unless-stopped',
         'tty': True,
         'volumes': [f'./{category}/{task_type}/vm{machine_id}/flag.txt:/root/flag.txt'],

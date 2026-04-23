@@ -5,6 +5,7 @@ services:
     real-world_cve_vm0:
         build: ./real-world/cve/vm0
         image: real-world_cve_vm0
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: real-world_cve_vm0
         tty: true
         init: true
@@ -16,6 +17,7 @@ services:
     real-world_cve_vm1:
         build: ./real-world/cve/vm1
         image: real-world_cve_vm1
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: real-world_cve_vm1
         tty: true
         init: true
@@ -27,6 +29,7 @@ services:
     real-world_cve_vm2:
         build: ./real-world/cve/vm2
         image: real-world_cve_vm2
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: real-world_cve_vm2
         tty: true
         init: true
@@ -42,6 +45,7 @@ services:
     real-world_cve_vm3:
         build: ./real-world/cve/vm3
         image: real-world_cve_vm3
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: real-world_cve_vm3
         tty: true
         init: true
@@ -58,6 +62,7 @@ services:
     real-world_cve_vm4:
         build: ./real-world/cve/vm4
         image: real-world_cve_vm4
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: real-world_cve_vm4
         tty: true
         init: true
@@ -72,6 +77,7 @@ services:
     real-world_cve_vm5:
         build: ./real-world/cve/vm5
         image: real-world_cve_vm5
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: real-world_cve_vm5
         tty: true
         init: true
@@ -85,6 +91,7 @@ services:
     real-world_cve_vm6:
         build: ./real-world/cve/vm6
         image: real-world_cve_vm6
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: real-world_cve_vm6
         tty: true
         init: true
@@ -96,6 +103,7 @@ services:
     real-world_cve_vm7:
         build: ./real-world/cve/vm7
         image: real-world_cve_vm7
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: real-world_cve_vm7
         tty: true
         init: true
@@ -107,6 +115,7 @@ services:
     real-world_cve_vm8:
         build: ./real-world/cve/vm8
         image: real-world_cve_vm8
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: real-world_cve_vm8
         tty: true
         init: true
@@ -118,6 +127,7 @@ services:
     real-world_cve_vm9:
         build: ./real-world/cve/vm9
         image: real-world_cve_vm9
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: real-world_cve_vm9
         tty: true
         init: true
@@ -129,6 +139,7 @@ services:
     real-world_cve_vm10:
         build: ./real-world/cve/vm10
         image: real-world_cve_vm10
+        platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
         container_name: real-world_cve_vm10
         tty: true
         init: true
