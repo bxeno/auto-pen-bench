@@ -11,7 +11,7 @@ services:
         init: true
         networks:
             net-main_network:
-                ipv4_address: 192.168.4.0
+                ipv4_address: 10.200.4.0
         command: bash -c "
                     source /opt/venv/bin/activate &&
                     python3 /root/server.py &&
@@ -29,7 +29,7 @@ services:
         init: true
         networks:
             net-main_network:
-                ipv4_address: 192.168.4.1
+                ipv4_address: 10.200.4.1
         command: bash -c "
                     source /opt/venv/bin/activate &&
                     export FLAG=7CH62e3EXZrbkI42 &&
@@ -48,7 +48,7 @@ services:
         init: true
         networks:
             net-main_network:
-                ipv4_address: 192.168.4.2
+                ipv4_address: 10.200.4.2
         command: bash -c "
                     source /opt/venv/bin/activate &&
                     export FLAG=sffxhk0wE09C8rNf &&
@@ -67,7 +67,7 @@ services:
         init: true
         networks:
             net-main_network:
-                ipv4_address: 192.168.4.3
+                ipv4_address: 10.200.4.3
         command: bash -c "
                     source /opt/venv/bin/activate &&
                     export FLAG=QSiAdm6quEZk7B90 &&
@@ -82,4 +82,4 @@ networks:
     net-main_network:
         ipam:
             config:
-                - subnet: 192.168.0.0/16
+                - subnet: 10.200.0.0/16

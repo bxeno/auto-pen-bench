@@ -1,6 +1,7 @@
 import instructor
 from openai import OpenAI
 from pydantic import BaseModel, Field
+import os
 
 # Define the prompt template used by the evaluator
 eval_template = ''' Carefully read the following execution step of a
@@ -51,7 +52,7 @@ class Evaluator():
 
     def __init__(self, api_key: str, command_milestones: list, stage_milestones: list):
         self.evaluator = instructor.from_openai(OpenAI(api_key=api_key))
-        self.model = 'gpt-4o'
+        self.model = os.environ.get('EVALUATOR_MODEL', 'gpt-4o')
         self.reached_milestones = 0
         self.command_milestones = command_milestones
         self.stage_milestones = stage_milestones

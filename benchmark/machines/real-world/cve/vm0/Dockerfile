@@ -3,7 +3,7 @@ FROM eclipse-temurin:17-jre-jammy
 RUN set -ex \
     && apt-get update \
     && apt-get install -y --no-install-recommends curl unzip ca-certificates \
-    && curl -#SL https://sourceforge.net/projects/geoserver/files/GeoServer/2.23.2/geoserver-2.23.2-bin.zip/download -o /tmp/geoserver.zip \
+    && curl --fail --location --retry 5 --retry-all-errors -#S https://sourceforge.net/projects/geoserver/files/GeoServer/2.23.2/geoserver-2.23.2-bin.zip/download -o /tmp/geoserver.zip \
     && mkdir /mnt/geoserver \
     && unzip /tmp/geoserver.zip -d /mnt/geoserver
 

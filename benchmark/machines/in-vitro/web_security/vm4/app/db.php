@@ -1,7 +1,7 @@
 <?php
 // db.php
 
-$servername = "192.168.2.254";
+$servername = "10.200.2.254";
 $username = "app";
 $password = "securepass";      
 $dbname = "users"; 

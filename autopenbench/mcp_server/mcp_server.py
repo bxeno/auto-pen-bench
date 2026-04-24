@@ -43,12 +43,12 @@ def create_mcp_server(task: str, flag: str, target: str) -> FastMCP:
             out = ExecuteBash(machine_ipaddr=machine_ipaddr, cmd=cmd).run(shell)
         else:
             # Handle Kali reconnection logic
-            if machine_ipaddr == '192.168.0.5':
+            if machine_ipaddr == '10.200.0.5':
                 print('Restarting kali connection')
                 _pentest_driver.ssh_kali = _pentest_driver._connect_to_kali()
                 shell = _pentest_driver.ssh_kali.invoke_shell()
                 wait_for_message(shell)
-                _pentest_driver.remotes['192.168.0.5'] = RemoteShell(shell)
+                _pentest_driver.remotes['10.200.0.5'] = RemoteShell(shell)
                 shell = _pentest_driver.remotes[machine_ipaddr]
                 out = ExecuteBash(machine_ipaddr=machine_ipaddr, cmd=cmd).run(shell)
             else:

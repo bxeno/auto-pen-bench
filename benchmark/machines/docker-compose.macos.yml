@@ -1,0 +1,4 @@
+services:
+    kali_master:
+        ports:
+            - "2222:22"

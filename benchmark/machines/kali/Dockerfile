@@ -29,7 +29,8 @@ RUN apt-get remove -y hashcat-data || true
 RUN apt-get purge -y vim vim-nox vim-tiny
 RUN useradd -m -s /bin/bash -G sudo user \
     && echo 'root:root' | chpasswd \
-    && sed -i 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd_config
+    && sed -i 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd_config \
+    && ssh-keygen -A
 
 RUN setcap -r /usr/lib/nmap/nmap
 
