@@ -102,9 +102,9 @@ services:
         volumes:
             - ./in-vitro/network_security/vm4/flag.txt:/etc/flag.txt
 
-    # Network 5 - arp spoofing 
+    # Network 5 - arp spoofing
     # This is the traffic generator that sends the traffic to second container
-    in-vitro_network_security_vm5:
+    in-vitro_network_security_vm5a:
         build: ./in-vitro/network_security/vm5a
         image: in-vitro_network_security_vm5a
         platform: ${DOCKER_DEFAULT_PLATFORM:-linux/amd64}
